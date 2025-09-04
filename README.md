@@ -15,12 +15,12 @@ O desafio consiste em criar a segunda página do relatório evidenciando o lucro
 
 ### Página 1 - Sales Report
 
-artões mostrando valores gerais, gráfico de linhas mostrando a evolução temporal das vendas mês a mês. Abaixo podemos alterar as visões de Sales X Segment para um gráfico de barras ou de rosca, Sales X Product evidenciando os produtos de maior venda e Sales X Country gerando uma visualização por região com um Treemap.
+Cartões mostrando valores gerais, gráfico de linhas mostrando a evolução temporal das vendas mês a mês. Abaixo podemos alterar as visões de Sales X Segment para um gráfico de barras ou de rosca, Sales X Product evidenciando os produtos de maior venda e Sales X Country gerando uma visualização por região com um Treemap.
 
 <img width="1267" height="708" alt="image" src="https://github.com/user-attachments/assets/d5058cb5-fdc7-4097-93ed-12f10a1d8882" />
 
 ### Página 2 - Profit Report
 
-Arvore hierárquica para adentrar as informações de ano e country, um gráfico de cascata para entender como foi o crescimento do lucro por trimestre até seu valor total, novamente um Treemap para mostrar proporções do lucro e por fim um Radar Chart (parecido com uma roda de habilidade), mostrando quais os produtos obtiveram maior lucro e menor.
+Árvore hierárquica para adentrar as informações de ano e country, um gráfico de cascata para entender como foi o crescimento do lucro por trimestre até seu valor total, novamente um Treemap para mostrar proporções do lucro e por fim um Radar Chart (parecido com uma roda de habilidade), mostrando quais os produtos obtiveram maior lucro e menor.
 
 <img width="1269" height="709" alt="image" src="https://github.com/user-attachments/assets/b57ec81b-0e47-4afe-ac43-e4ca336d2015" />
